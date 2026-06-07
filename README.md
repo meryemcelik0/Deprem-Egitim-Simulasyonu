@@ -40,7 +40,7 @@ Oyun bir kütüphane ortamında başlamaktadır. Deprem başladığında oyuncun
 
 
 ## Proje Dosyaları
-
+https://drive.google.com/file/d/1RkIikuhd-xWXiJ8H1gVaDKSGK7PStHMo/view?usp=sharing
 ## Geliştirici
 Meryem Çelik 132430041
 
