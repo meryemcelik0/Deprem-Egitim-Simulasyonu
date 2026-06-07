@@ -39,8 +39,10 @@ Oyun bir kütüphane ortamında başlamaktadır. Deprem başladığında oyuncun
 <img width="778" height="383" alt="Ekran görüntüsü 2026-06-07 162738" src="https://github.com/user-attachments/assets/229cf79a-ed4b-4ca7-b4ef-259c331d826c" />
 
 
+## Proje Dosyaları
+
 ## Geliştirici
 Meryem Çelik 132430041
 
 ## Youtube Video
-Youtube proje tanıtım videosu izlemek için:
+Youtube proje tanıtım videosu izlemek için: (https://youtu.be/XQFVCrG9a2A?si=jSYXlAWGPDH9RmoO)
